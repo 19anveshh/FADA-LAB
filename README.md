@@ -11,56 +11,40 @@ FAI DA (Fundamentals of Artificial Intelligence & Data Analytics) Lab Experiment
 
 ## Experiment 1: Python Essentials - Files, APIs & JSON
 
-Reads student records from CSV, calculates totals and grades, fetches supplementary JSON data, and saves a combined JSON result.
+Reads student records from CSV, calculates totals and grades, fetches supplementary data from JSONPlaceholder API, and saves combined results.
 
 **Files:**
-- `session1_student_records.py` — main Python program
-- `students.csv` — sample student marks
-- `supplementary.json` — offline supplementary data (works without internet)
-- `combined_results.json` — generated output
+- `exp1_files_api_json.py` — main Python program
+- `students.csv` — sample student marks (5 subjects)
+- `sample_posts.json` — offline supplementary data
+- `combined_result.json` — generated output
 - `screenshot.png` — terminal output evidence
 
 **Run:**
 ```
 python -m pip install requests
-python session1_student_records.py
+python exp1_files_api_json.py
 ```
 
-**Output:**
-```
-STUDENT MARKS REPORT - ANVESH
---------------------------------------
-Shashi     Total: 275 Grade: A
-Diya       Total: 235 Grade: C
-Arjun      Total: 203 Grade: D
-Meera      Total: 145 Grade: D
-Rohan      Total: 263 Grade: B
---------------------------------------
-Supplementary data loaded: Malla Reddy Vishwavidyapeeth
-Saved combined JSON file: combined_results.json
-```
+## Experiment 2: Data Cleaning with NumPy and Pandas
 
-## Experiment 2: Data Cleaning and Manipulation with NumPy and Pandas
-
-Loads the Titanic dataset, handles missing values, removes duplicates, corrects data types, filters/sorts, groups/aggregates by passenger class, and compares NumPy vectorised vs Python loop performance.
+Loads the Titanic dataset, handles missing values, removes duplicates, corrects data types, filters/sorts, groups by survival, and compares NumPy vectorised vs Python loop performance.
 
 **Files:**
-- `experiment2.py` — main Python program
-- `titanic.csv` — Titanic dataset
+- `exp2_numpy_pandas.py` — main Python program
+- `titanic.csv` — Titanic dataset (891 rows)
 - `screenshot.png` — terminal output evidence
 
 **Run:**
 ```
 python -m pip install pandas numpy
-python experiment2.py
+python exp2_numpy_pandas.py
 ```
 
 ## Concepts Covered
 
 - CSV/JSON file handling
-- REST API requests with fallback to local JSON
-- Functions, lists, dictionaries
-- Exception handling
-- Pandas data cleaning (missing values, duplicates, data types)
-- Filtering, sorting, grouping, aggregation
+- REST API requests with offline fallback
+- Grade calculation (O, A+, A, B, C, D, F)
+- Pandas data cleaning
 - NumPy vectorised vs Python loop benchmarking
