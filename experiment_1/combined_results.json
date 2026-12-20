@@ -1,0 +1,63 @@
+{
+    "prepared_by": "Anvesh",
+    "students": [
+        {
+            "name": "Shashi",
+            "marks": [
+                92,
+                88,
+                95
+            ],
+            "total": 275,
+            "grade": "A"
+        },
+        {
+            "name": "Diya",
+            "marks": [
+                78,
+                82,
+                75
+            ],
+            "total": 235,
+            "grade": "C"
+        },
+        {
+            "name": "Arjun",
+            "marks": [
+                65,
+                70,
+                68
+            ],
+            "total": 203,
+            "grade": "D"
+        },
+        {
+            "name": "Meera",
+            "marks": [
+                45,
+                52,
+                48
+            ],
+            "total": 145,
+            "grade": "D"
+        },
+        {
+            "name": "Rohan",
+            "marks": [
+                88,
+                91,
+                84
+            ],
+            "total": 263,
+            "grade": "B"
+        }
+    ],
+    "supplementary_data": {
+        "college": "Malla Reddy Vishwavidyapeeth",
+        "campus": "Malla Reddy Technical Campus",
+        "department": "Department of Data Science",
+        "subject": "Fundamentals of Artificial Intelligence & Data Analytics Lab",
+        "semester": "II-II",
+        "section": "A"
+    }
+}
