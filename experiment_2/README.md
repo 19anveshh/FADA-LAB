@@ -9,3 +9,7 @@
 ## Output
 
 ![screenshot](screenshot.png)
+
+![output part 1](output_part1.png)
+
+![output part 2](output_part2.png)

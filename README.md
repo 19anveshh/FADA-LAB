@@ -36,6 +36,8 @@ Loads the Titanic dataset, handles missing values, removes duplicates, corrects 
 - `exp2_numpy_pandas.py` — main Python program
 - `titanic.csv` — Titanic dataset (891 rows)
 - `screenshot.png` — terminal output evidence
+- `output_part1.png` — terminal output screenshot (part 1)
+- `output_part2.png` — terminal output screenshot (part 2)
 
 **Run:**
 ```
