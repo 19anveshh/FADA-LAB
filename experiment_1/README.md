@@ -9,3 +9,7 @@
 ## Output
 
 ![screenshot](screenshot.png)
+
+![table output](output_table.png)
+
+![json output](output_json.png)

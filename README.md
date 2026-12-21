@@ -19,6 +19,8 @@ Reads student records from CSV, calculates totals and grades, fetches supplement
 - `sample_posts.json` — offline supplementary data
 - `combined_result.json` — generated output
 - `screenshot.png` — terminal output evidence
+- `output_table.png` — terminal table output screenshot
+- `output_json.png` — combined JSON output screenshot
 
 **Run:**
 ```
